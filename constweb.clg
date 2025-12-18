@@ -1,0 +1,41 @@
+new.command() [
+    read.title(${cmd^title})
+   read.int32()
+    command()
+    read.int32()
+  ]
+
+  new.command() [
+    read.title(${cmd^title})
+   read.int16()
+    command()
+    read.int16(${cmd^title})
+  ]
+
+  new.command() [
+    read.title(${cmd^title})
+   read.int64()
+    command()
+      read.int64(${cmd^title})
+  ]
+
+  new.command() [
+    read.title(${cmd^title})
+   read.intx()
+    command()
+    read.intx(${cmd^title})
+  ]
+
+  new.command() [
+    read.title(${cmd^title})
+   read.string()
+    command()
+     read.string(${cmd^title})
+  ]
+
+  new.command() [
+    read.title(${cmd^title})
+   read.int32()
+    command()
+     read.int32(${cmd^title})
+]
